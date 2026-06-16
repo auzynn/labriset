@@ -1,0 +1,47 @@
+# Daftar Tugas Pembangunan SIM Lab Riset Informatika
+
+- [x] **1. Planning dengan AI**
+  - [x] Desain skema database (24 tabel migrasi)
+  - [x] Pemetaan router frontend (Vue Router)
+  - [x] Penentuan tech stack (Laravel 13 + Vue 3 SPA + Vite)
+- [/] **2. Setup Landing Page**
+  - [x] Implementasi layout dasar (Header, Jumbotron, Maps, Footer)
+  - [x] Penulisan deskripsi profil & roadmap riil (mengganti Lorem Ipsum)
+  - [ ] Pengisian berkas media (roadmap diagram dll.)
+- [ ] **3. Revisi Landing Page**
+  - [ ] Optimalisasi performa pemuatan aset
+  - [ ] Implementasi responsivitas tampilan (CSS Media Queries untuk mobile/tablet)
+- [ ] **4. Frontend Dashboard Masing-Masing User Role**
+  - [ ] Pembuatan Dashboard Admin
+  - [ ] Pembuatan Dashboard Mahasiswa
+  - [ ] Pembuatan Dashboard Supervisor (Kepala Lab)
+  - [ ] Pembuatan Dashboard Dosen
+  - [ ] Logika otorisasi & redirect berdasarkan role setelah login
+- [ ] **5. Frontend Dashboard Umum**
+  - [ ] Pembuatan halaman ringkasan (overview) / statistik publik penggunaan laboratorium setelah login
+- [/] **6. Backend API Routes**
+  - [x] API Rute Autentikasi (Sanctum Login & Google SSO)
+  - [x] Implementasi 12 Eloquent Model baru (`Dosen`, `Mahasiswa`, `Perangkat`, dll.)
+  - [x] Aktivasi seeders peran & user default (`RoleSeeder` & `UserSeeder`)
+  - [ ] API CRUD Data Master (Dosen, Mahasiswa, Ruangan, Perangkat)
+  - [ ] API Operasional (Peminjaman Ruangan, Peminjaman Perangkat, Presensi, Sertifikasi)
+- [ ] **7. Integrasi Frontend dan Backend**
+  - [x] Integrasi halaman login dengan API backend
+  - [ ] Integrasi halaman profil, detail dosen, buku, publikasi dengan data riil dari database
+  - [ ] Integrasi formulir peminjaman dan presensi dengan API backend
+- [/] **8. Testing Local dan Revisi**
+  - [x] Upgrade framework Laravel 13 & PHPUnit 12
+  - [ ] Pengujian fungsionalitas CRUD & alur bisnis (Peminjaman & Presensi)
+  - [ ] Perbaikan bug dari hasil testing lokal
+- [ ] **9. Push Web App ke Github**
+  - [ ] Menghubungkan Git lokal ke repositori remote Github
+  - [ ] Push codebase versi terbaru
+- [ ] **10. Deploy Landing Page ke VPS CepatCloud**
+  - [ ] Setup VPS (OS Linux, Web Server, PHP 8.3+, MySQL, Node.js)
+  - [ ] Clone repository & konfigurasi environment `.env` di VPS
+  - [ ] Build file produksi frontend (`npm run build`)
+- [ ] **11. Testing Production Deployment**
+  - [ ] Verifikasi fungsi login Google SSO secara live
+  - [ ] Pengujian performa & permission file di server
+- [ ] **12. Final Showcase**
+  - [ ] Demo aplikasi lengkap kepada Kepala Lab / Dosen Pembimbing
